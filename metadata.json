@@ -1,0 +1,8 @@
+{
+  "name": "Remix San Verdia — Open World Map",
+  "description": "Peta dunia terbuka 3D realistis dan ringan terinspirasi GTA 5 dengan jaringan jalan kota yang saling terhubung, pegunungan, danau, sungai, pantai, dan lautan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
